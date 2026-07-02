@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Elektriker Mannheim | rextronic – Elektroinstallation, Smart Home & Photovoltaik</title>
+<meta name="description" content="rextronic – Ihr Elektrofachbetrieb in Mannheim. Elektroinstallation, Smart Home (Loxone/KNX), Photovoltaik & Sicherheitstechnik. Kostenloses Angebot in 24h. Tel: 01525 4148082">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="geo.region" content="DE-BW">
+<meta name="geo.placename" content="Mannheim">
+<meta name="geo.position" content="49.4875;8.4660">
+<link rel="canonical" href="https://www.rextronic.de/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="rextronic | Elektriker Mannheim – Elektro, Smart Home & Photovoltaik">
+<meta property="og:description" content="Elektroinstallation, Smart Home & Photovoltaik aus einer Hand – rextronic in Mannheim.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://www.rextronic.de/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ElectricalContractor",
+  "name": "rextronic",
+  "alternateName": "rextronic Inh. Kujtim Rexhepi",
+  "description": "Elektrofachbetrieb für Elektroinstallation, Smart Home, Photovoltaik, Licht- und Sicherheitstechnik in Mannheim und der Metropolregion Rhein-Neckar.",
+  "url": "https://www.rextronic.de/",
+  "telephone": "+491525 4148082",
+  "email": "info@rextronic.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sandhofer Str. 21",
+    "addressLocality": "Mannheim",
+    "postalCode": "68305",
+    "addressCountry": "DE"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 49.4875, "longitude": 8.4660 },
+  "areaServed": ["Mannheim","Heidelberg","Ludwigshafen","Viernheim","Weinheim","Schwetzingen","Speyer","Karlsruhe","Kaiserslautern","Darmstadt"],
+  "priceRange": "€€",
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "9" },
+  "sameAs": ["https://www.instagram.com/fa.rextronic/"]
+}
+</script>
+<style>
+:root{
+  --void:#06080A; --base:#0B0E11; --layer:#12161B;
+  --primary:#D4410C; --primary-hover:#B93A0A; --primary-glow:rgba(212,65,12,.35);
+  --secondary:#2A5C46; --secondary-l:#3E7C61;
+  --text-main:#F3EFE9; --text-muted:#9AA3AA;
+  --border:rgba(255,255,255,.07); --border-m:rgba(255,255,255,.14);
+  --font-display:'Playfair Display',serif; --font-ui:'Barlow Condensed',sans-serif; --font-body:'Barlow',sans-serif;
+  --ease:cubic-bezier(.19,1,.22,1); --ease-s:cubic-bezier(.4,0,.2,1);
+  --t-fast:.25s; --t-mid:.5s; --t-slow:.9s;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--void);color:var(--text-main);font-family:var(--font-body);font-weight:300;line-height:1.65;overflow-x:hidden;}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:700;line-height:1.1;letter-spacing:-.01em;}
+.eyebrow{font-family:var(--font-ui);text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;color:var(--primary);font-weight:600;}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;}
+section{position:relative;}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-ui);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.9rem;padding:16px 30px;border-radius:2px;cursor:pointer;position:relative;overflow:hidden;transition:transform var(--t-fast) var(--ease-s),box-shadow var(--t-fast) var(--ease-s);border:1px solid transparent;}
+.btn::before{content:'';position:absolute;inset:0;background:rgba(255,255,255,.18);transform:translateX(-100%);transition:transform var(--t-mid) var(--ease-s);}
+.btn:hover::before{transform:translateX(0%);}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 24px var(--primary-glow);}
+.btn-primary:hover{box-shadow:0 12px 32px var(--primary-glow);}
+.btn-ghost{border-color:var(--border-m);color:var(--text-main);background:transparent;}
+.btn-ghost:hover{border-color:var(--primary);}
+.micro{font-family:var(--font-ui);font-size:.75rem;color:var(--text-muted);letter-spacing:.05em;margin-top:10px;}
+
+/* CURSOR */
+@media(hover:hover){
+  .cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;border-radius:50%;z-index:9999;transform:translate(-50%,-50%);}
+  .cursor-dot{width:8px;height:8px;background:var(--primary);}
+  .cursor-ring{width:34px;height:34px;border:1px solid var(--primary);transition:width var(--t-fast),height var(--t-fast),opacity var(--t-fast);opacity:.6;}
+}
+@media(hover:none){.cursor-dot,.cursor-ring{display:none;}}
+
+/* NAV */
+header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:26px 0;transition:all var(--t-mid) var(--ease-s);border-bottom:1px solid transparent;}
+header.stuck{padding:14px 0;background:rgba(6,8,10,.86);backdrop-filter:blur(20px);border-bottom-color:var(--border);}
+.navrow{display:flex;align-items:center;justify-content:space-between;}
+.logo{font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:#fff;}
+.logo span{color:var(--primary);}
+.logo small{display:block;font-family:var(--font-ui);font-size:.62rem;letter-spacing:.2em;color:var(--text-muted);text-transform:uppercase;font-weight:500;margin-top:2px;}
+nav.links{display:flex;gap:34px;font-family:var(--font-ui);font-size:.92rem;letter-spacing:.02em;}
+nav.links a{position:relative;padding:4px 0;color:#e9e5df;}
+nav.links a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--primary);transition:width var(--t-fast) var(--ease-s);}
+nav.links a:hover::after{width:100%;}
+.nav-cta{display:flex;align-items:center;gap:18px;}
+.nav-phone{font-family:var(--font-ui);font-weight:600;font-size:1rem;display:flex;align-items:center;gap:8px;}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;}
+.burger span{width:26px;height:2px;background:#fff;}
+@media(max-width:960px){nav.links,.nav-phone{display:none;}.burger{display:flex;}}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:120px;padding-bottom:60px;background:
+  radial-gradient(ellipse 80% 60% at 75% 20%, rgba(212,65,12,.14), transparent 60%),
+  radial-gradient(ellipse 60% 50% at 10% 90%, rgba(42,92,70,.12), transparent 60%),
+  var(--void);position:relative;}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;}
+.hero h1{font-size:clamp(2.4rem,4.6vw,4rem);color:#fff;margin:18px 0 22px;}
+.hero h1 em{font-style:italic;color:var(--primary);font-weight:500;}
+.hero p.lead{font-size:1.15rem;color:var(--text-muted);max-width:520px;margin-bottom:32px;}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start;}
+.trust-row{display:flex;gap:28px;margin-top:44px;flex-wrap:wrap;}
+.trust-item{font-family:var(--font-ui);font-size:.86rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;}
+.trust-item b{color:#fff;font-weight:600;}
+.stars{color:#E8B94A;letter-spacing:2px;}
+.hero-visual{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;border:1px solid var(--border-m);background:linear-gradient(160deg,#1a2229,#090b0d);}
+.hero-visual::before{content:'';position:absolute;inset:0;background:
+  repeating-linear-gradient(115deg, rgba(212,65,12,.05) 0 2px, transparent 2px 42px),
+  radial-gradient(circle at 30% 20%, rgba(212,65,12,.25), transparent 45%);}
+.hero-badge{position:absolute;bottom:24px;left:24px;right:24px;background:rgba(6,8,10,.72);backdrop-filter:blur(10px);border:1px solid var(--border-m);border-radius:4px;padding:16px 18px;font-family:var(--font-ui);font-size:.85rem;display:flex;justify-content:space-between;animation:float 6s ease-in-out infinite;}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:70px;border-radius:4px;overflow:hidden;}
+.stat{background:var(--void);padding:26px 20px;text-align:center;}
+.stat b{display:block;font-family:var(--font-display);font-size:1.9rem;color:#fff;}
+.stat span{font-family:var(--font-ui);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr;}.hero-visual{order:-1;aspect-ratio:16/10;}.stats-bar{grid-template-columns:repeat(2,1fr);}}
+
+/* TICKER */
+.ticker-strip{background:var(--primary);overflow:hidden;padding:13px 0;white-space:nowrap;}
+.ticker-track{display:inline-flex;animation:ticker 30s linear infinite;}
+.ticker-track span{font-family:var(--font-ui);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem;color:#fff;padding:0 34px;}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* SECTION HEADS */
+.sec-head{max-width:640px;margin-bottom:56px;}
+.sec-head h2{font-size:clamp(1.9rem,3.4vw,2.7rem);color:#fff;margin-top:14px;}
+.sec-pad{padding:120px 0;}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .75s var(--ease),transform .75s var(--ease);}
+[data-reveal="left"]{transform:translateX(-30px);}
+[data-reveal="right"]{transform:translateX(30px);}
+[data-reveal="scale"]{transform:scale(.94);}
+[data-reveal].revealed{opacity:1;transform:none;}
+[data-delay="1"]{transition-delay:.08s}[data-delay="2"]{transition-delay:.16s}[data-delay="3"]{transition-delay:.24s}[data-delay="4"]{transition-delay:.32s}[data-delay="5"]{transition-delay:.4s}
+
+/* USP STRIP */
+.usp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);}
+.usp{background:var(--base);padding:34px 28px;}
+.usp .num{font-family:var(--font-ui);color:var(--primary);font-weight:700;font-size:.85rem;letter-spacing:.05em;}
+.usp h4{color:#fff;font-size:1.15rem;margin:12px 0 8px;font-weight:700;}
+.usp p{color:var(--text-muted);font-size:.92rem;}
+@media(max-width:960px){.usp-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.usp-grid{grid-template-columns:1fr;}}
+
+/* SERVICES EDITORIAL GRID */
+.svc-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:auto auto;gap:22px;}
+.svc-card{background:var(--layer);border:1px solid var(--border);border-radius:6px;padding:34px;position:relative;overflow:hidden;transition:background var(--t-fast),transform var(--t-fast);}
+.svc-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:2px;background:var(--primary);transform:scaleX(0);transform-origin:left;transition:transform var(--t-mid) var(--ease-s);}
+.svc-card:hover::before{transform:scaleX(1);}
+.svc-card:hover{background:#161b21;transform:translateY(-3px);}
+.svc-feature{grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;min-height:420px;background:linear-gradient(160deg,#161b21,#0c0f12);}
+.svc-card .n{font-family:var(--font-ui);color:var(--text-muted);font-size:.8rem;letter-spacing:.1em;}
+.svc-card h3{color:#fff;font-size:1.5rem;margin:14px 0 10px;}
+.svc-feature h3{font-size:2rem;}
+.svc-card p{color:var(--text-muted);font-size:.94rem;margin-bottom:16px;}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
+.tag{font-family:var(--font-ui);font-size:.72rem;letter-spacing:.04em;padding:5px 11px;border:1px solid var(--border-m);border-radius:20px;color:var(--text-muted);}
+.arrow{font-family:var(--font-ui);color:var(--primary);font-weight:600;font-size:.9rem;display:inline-flex;gap:6px;align-items:center;opacity:0;transition:opacity var(--t-fast);}
+.svc-card:hover .arrow{opacity:1;}
+@media(max-width:960px){.svc-grid{grid-template-columns:1fr 1fr;}.svc-feature{grid-column:span 2;grid-row:span 1;min-height:auto;}}
+@media(max-width:600px){.svc-grid{grid-template-columns:1fr;}.svc-feature{grid-column:span 1;}}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center;}
+.about-photo{position:relative;aspect-ratio:4/5;border-radius:6px;background:linear-gradient(150deg,#171d24,#0a0c0e);border:1px solid var(--border-m);overflow:hidden;}
+.about-photo::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 70% 80%,rgba(212,65,12,.22),transparent 50%);}
+.floatcard{position:absolute;bottom:-22px;right:-22px;background:var(--primary);color:#fff;padding:22px 26px;border-radius:4px;font-family:var(--font-display);animation:float 5.5s ease-in-out infinite;}
+.floatcard b{display:block;font-size:1.9rem;}
+.floatcard span{font-family:var(--font-ui);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;}
+.about-copy .badges{display:flex;gap:14px;flex-wrap:wrap;margin:26px 0;}
+.badge{border:1px solid var(--border-m);border-radius:4px;padding:10px 16px;font-family:var(--font-ui);font-size:.8rem;color:var(--text-muted);}
+.strengths{list-style:none;margin-top:22px;display:flex;flex-direction:column;gap:16px;}
+.strengths li{display:flex;gap:14px;font-size:.98rem;color:#dcd8d1;}
+.strengths li::before{content:'';flex-shrink:0;width:8px;height:8px;background:var(--primary);border-radius:50%;margin-top:8px;}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr;}.floatcard{position:static;display:inline-block;margin-top:16px;}}
+
+/* MEHRWERT / FÖRDERUNG */
+.value-band{background:linear-gradient(180deg,var(--secondary) 0%, #1c4535 100%);border-radius:8px;padding:60px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
+.value-band h2{color:#fff;}
+.value-band p{color:#d7e6dc;}
+.fund-list{display:flex;flex-direction:column;gap:0;}
+.fund-item{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.15);font-family:var(--font-ui);}
+.fund-item b{color:#fff;font-size:1.05rem;}
+.fund-item span{color:#cfe3d8;font-size:.85rem;}
+@media(max-width:900px){.value-band{grid-template-columns:1fr;padding:40px 26px;}}
+
+/* PROCESS */
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;position:relative;}
+.proc{position:relative;padding:30px 10px 0;}
+.proc .ghost{font-family:var(--font-display);font-size:5.5rem;color:#fff;opacity:.05;position:absolute;top:-30px;left:0;line-height:1;}
+.proc-icon{width:52px;height:52px;border:1px solid var(--border-m);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--primary);font-family:var(--font-ui);font-weight:700;}
+.proc h4{color:#fff;font-size:1.15rem;margin-bottom:8px;}
+.proc p{color:var(--text-muted);font-size:.9rem;}
+@media(max-width:900px){.proc-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.proc-grid{grid-template-columns:1fr;}}
+
+/* REVIEWS */
+.rev-top{display:flex;gap:50px;align-items:center;margin-bottom:50px;flex-wrap:wrap;}
+.rev-score{font-family:var(--font-display);font-size:4.5rem;color:#fff;}
+.rev-bars{flex:1;min-width:220px;}
+.rev-bar-row{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-family:var(--font-ui);font-size:.78rem;color:var(--text-muted);}
+.rev-bar-track{flex:1;height:6px;background:var(--border);border-radius:3px;overflow:hidden;}
+.rev-bar-fill{height:100%;background:#E8B94A;}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.rev-card{background:var(--layer);border:1px solid var(--border);border-radius:6px;padding:28px;}
+.rev-card .stars{margin-bottom:14px;display:block;}
+.rev-card p{color:#d7d3cd;font-size:.94rem;margin-bottom:16px;font-style:italic;}
+.rev-card .who{font-family:var(--font-ui);font-size:.82rem;color:var(--text-muted);}
+@media(max-width:900px){.rev-grid{grid-template-columns:1fr;}}
+
+/* AREA */
+.area-tags{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;}
+.area-tags .tag{font-size:.85rem;padding:9px 18px;}
+
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--border);padding:24px 0;cursor:pointer;}
+.faq-q{display:flex;justify-content:space-between;align-items:center;font-family:var(--font-ui);font-size:1.08rem;color:#fff;font-weight:500;}
+.faq-q .plus{font-size:1.6rem;color:var(--primary);transition:transform var(--t-fast) var(--ease-s);font-weight:300;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height var(--t-mid) var(--ease-s);}
+.faq-a p{color:var(--text-muted);padding-top:16px;font-size:.95rem;max-width:80ch;}
+
+/* FINAL CTA */
+.cta-band{background:linear-gradient(120deg,var(--primary),#A8360A);border-radius:10px;padding:80px 60px;text-align:center;}
+.cta-band h2{color:#fff;font-size:clamp(2rem,4vw,3rem);margin-bottom:22px;}
+.cta-band .buttons{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:30px;}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;}
+.cta-band .btn-primary{background:#fff;color:var(--primary);}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;}
+.contact-info{display:flex;flex-direction:column;gap:24px;}
+.cinfo-item{display:flex;gap:16px;align-items:flex-start;}
+.cinfo-item .ic{width:44px;height:44px;border-radius:50%;background:var(--layer);border:1px solid var(--border-m);display:flex;align-items:center;justify-content:center;color:var(--primary);flex-shrink:0;font-weight:700;}
+.cinfo-item b{display:block;color:#fff;font-family:var(--font-ui);font-size:.95rem;}
+.cinfo-item span{color:var(--text-muted);font-size:.9rem;}
+form{display:flex;flex-direction:column;gap:16px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+input,select,textarea{width:100%;background:var(--layer);border:1px solid var(--border-m);border-radius:4px;padding:15px 16px;color:#fff;font-family:var(--font-body);font-size:.95rem;outline:none;transition:border-color var(--t-fast);}
+input:focus,select:focus,textarea:focus{border-color:var(--primary);}
+label{font-family:var(--font-ui);font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin-bottom:4px;display:block;}
+.submit-btn{margin-top:6px;}
+.privacy{font-size:.78rem;color:var(--text-muted);margin-top:4px;}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr;}.form-row{grid-template-columns:1fr;}}
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);padding:70px 0 30px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:50px;}
+footer h5{font-family:var(--font-ui);color:#fff;text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;margin-bottom:18px;}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:11px;}
+footer a{color:var(--text-muted);font-size:.9rem;}
+footer a:hover{color:var(--primary);}
+.foot-badges{display:flex;gap:12px;margin-top:20px;}
+.foot-bottom{border-top:1px solid var(--border);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--text-muted);}
+@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;}}
+
+/* FLOATING CTA MOBILE */
+.floating-call{position:fixed;bottom:20px;right:20px;z-index:900;width:60px;height:60px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;box-shadow:0 8px 24px rgba(212,65,12,.5);animation:pulse 3s ease-in-out infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 8px 24px rgba(212,65,12,.5)}50%{box-shadow:0 8px 40px rgba(212,65,12,.85)}}
+@media(min-width:961px){.floating-call{display:none;}}
+</style>
+</head>
+<body>
+
+<div class="cursor-dot"></div><div class="cursor-ring"></div>
+
+<!-- ══════════════════════════════ NAVIGATION ══════════════════════════════ -->
+<header id="header">
+  <div class="wrap navrow">
+    <a href="#top" class="logo">rex<span>tronic</span><small>Elektro · Smart Home · Energie</small></a>
+    <nav class="links">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#foerderung">Förderung</a>
+      <a href="#bewertungen">Bewertungen</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:015254148082" class="nav-phone">📞 01525 4148082</a>
+      <a href="#kontakt" class="btn btn-primary">Angebot erhalten</a>
+    </div>
+    <div class="burger"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<!-- ══════════════════════════════ HERO ══════════════════════════════ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Elektrofachbetrieb · Mannheim & Metropolregion Rhein-Neckar</div>
+        <h1>Elektroinstallation, die <em>funktioniert</em>.<br>Smart Home, das <em>alles verbindet</em>.</h1>
+        <p class="lead">rextronic ist Ihr Ansprechpartner für Elektroinstallation, Smart Home mit Loxone & KNX, Photovoltaik und Sicherheitstechnik in Mannheim, Heidelberg und der Region — geplant und umgesetzt aus einer Hand.</p>
+        <div class="hero-ctas">
+          <a href="#kontakt" class="btn btn-primary">Kostenloses Angebot erhalten →</a>
+          <a href="tel:015254148082" class="btn btn-ghost">Jetzt anrufen</a>
+        </div>
+        <p class="micro">Kostenlos · Unverbindlich · Antwort innerhalb 24h</p>
+        <div class="trust-row">
+          <div class="trust-item"><span class="stars">★★★★★</span> <b>5,0</b> (9 Bewertungen)</div>
+          <div class="trust-item">✓ <b>Berufshaftpflicht</b> versichert</div>
+          <div class="trust-item">✓ <b>Loxone & KNX</b> zertifizierte Partner</div>
+        </div>
+      </div>
+      <div class="hero-visual" data-reveal="scale">
+        <!-- 📸 Atmosphärisches Foto: Kujtim Rexhepi bei der Arbeit an einem offenen Sicherungskasten / Smart-Home-Panel, warmes Kunstlicht -->
+        <div class="hero-badge">
+          <div><b style="font-family:var(--font-ui);color:#fff;display:block;font-size:1.1rem;">Loxone Smart Home</b><span style="color:var(--text-muted);font-size:.8rem;">Zertifizierter Partnerbetrieb</span></div>
+          <div style="align-self:center;color:var(--primary);font-size:1.4rem;">⌁</div>
+        </div>
+      </div>
+    </div>
+    <div class="stats-bar" data-reveal="up">
+      <div class="stat"><b>5,0★</b><span>Google-Bewertung</span></div>
+      <div class="stat"><b>6</b><span>Leistungsbereiche</span></div>
+      <div class="stat"><b>9+</b><span>Premium-Partnermarken</span></div>
+      <div class="stat"><b>24h</b><span>Angebots-Rückmeldung</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker-strip">
+  <div class="ticker-track">
+    <span>⌁ ELEKTROINSTALLATION MANNHEIM</span><span>⌁ SMART HOME LOXONE & KNX</span><span>⌁ PHOTOVOLTAIK & SPEICHER</span><span>⌁ SICHERHEITSTECHNIK</span><span>⌁ IT-SERVICES & NETZWERKE</span>
+    <span>⌁ ELEKTROINSTALLATION MANNHEIM</span><span>⌁ SMART HOME LOXONE & KNX</span><span>⌁ PHOTOVOLTAIK & SPEICHER</span><span>⌁ SICHERHEITSTECHNIK</span><span>⌁ IT-SERVICES & NETZWERKE</span>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ USP STRIP ══════════════════════════════ -->
+<section class="sec-pad" style="padding-bottom:0;">
+  <div class="wrap">
+    <div class="usp-grid" data-reveal="up">
+      <div class="usp"><div class="num">01</div><h4>Versichert & seriös</h4><p>Berufshaftpflicht über die Continentale Sachversicherung AG – Ihr Zuhause ist bei uns abgesichert.</p></div>
+      <div class="usp"><div class="num">02</div><h4>Termintreue</h4><p>Feste Termine, klare Kommunikation. Sie wissen jederzeit, wann wir kommen und was passiert.</p></div>
+      <div class="usp"><div class="num">03</div><h4>Transparente Preise</h4><p>Festpreis-Angebote statt böser Überraschungen. Sie erfahren die Kosten vor Auftragsstart.</p></div>
+      <div class="usp"><div class="num">04</div><h4>Ein Betrieb, alle Gewerke</h4><p>Elektro, Smart Home, PV, IT & Sicherheit aus einer Hand – ohne Koordination mehrerer Firmen.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ LEISTUNGEN ══════════════════════════════ -->
+<section class="sec-pad" id="leistungen">
+  <div class="wrap">
+    <div class="sec-head" data-reveal="up">
+      <div class="eyebrow">Leistungen</div>
+      <h2>Elektriker in Mannheim für jedes Gewerk – geplant aus einer Hand.</h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card svc-feature" data-reveal="up">
+        <div>
+          <div class="n">01 — Kernleistung</div>
+          <h3>Smart Home mit Loxone & KNX</h3>
+          <p>Beleuchtung, Beschattung, Heizung und Sicherheit intelligent vernetzt – als zertifizierter Loxone-Partnerbetrieb planen und installieren wir Ihr Smart Home in Mannheim, Heidelberg, Karlsruhe, Kaiserslautern und Darmstadt.</p>
+          <div class="tags"><span class="tag">Smart Home Mannheim</span><span class="tag">Loxone Partner</span><span class="tag">KNX Installation</span></div>
+        </div>
+        <a href="#kontakt" class="arrow">Smart-Home-Beratung anfragen →</a>
+      </div>
+      <div class="svc-card" data-reveal="up" data-delay="1">
+        <div class="n">02</div>
+        <h3>Elektroinstallation</h3>
+        <p>Neubau, Altbausanierung, Niederspannungsanlagen und Netzwerktechnik – fachgerecht geplant und normgerecht umgesetzt.</p>
+        <div class="tags"><span class="tag">Altbausanierung Mannheim</span><span class="tag">Netzwerke</span></div>
+      </div>
+      <div class="svc-card" data-reveal="up" data-delay="2">
+        <div class="n">03</div>
+        <h3>Photovoltaik & Speicher</h3>
+        <p>PV-Anlagen und Speicherlösungen für nachhaltige, unabhängige Energieversorgung – inkl. Beratung zu Förderungen.</p>
+        <div class="tags"><span class="tag">Photovoltaik Mannheim</span><span class="tag">Speicherlösungen</span></div>
+      </div>
+      <div class="svc-card" data-reveal="up" data-delay="3">
+        <div class="n">04</div>
+        <h3>Sicherheitstechnik</h3>
+        <p>Videotechnik und Alarmsysteme, die Ihr Zuhause oder Ihr Unternehmen zuverlässig schützen.</p>
+        <div class="tags"><span class="tag">Videotechnik</span><span class="tag">Einbruchschutz</span></div>
+      </div>
+      <div class="svc-card" data-reveal="up" data-delay="4">
+        <div class="n">05</div>
+        <h3>Licht & Leuchten</h3>
+        <p>Innen-, Außen- und LED-Beleuchtung – energieeffizient geplant, von der Konzeption bis zur Montage.</p>
+        <div class="tags"><span class="tag">LED-Beleuchtung</span><span class="tag">Außenbeleuchtung</span></div>
+      </div>
+      <div class="svc-card" data-reveal="up" data-delay="5">
+        <div class="n">06 — Gesamtpaket</div>
+        <h3>Haustechnik & IT-Services</h3>
+        <p>Be- und Entlüftung, Rollladensteuerung sowie Netzwerk- & IT-Services – die technische Komplettbetreuung für Ihr Zuhause.</p>
+        <div class="tags"><span class="tag">IT Services Mannheim</span><span class="tag">Komplettbetreuung</span></div>
+        <a href="#kontakt" class="arrow">Komplettpaket anfragen →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ ÜBER UNS ══════════════════════════════ -->
+<section class="sec-pad" id="ueber-uns">
+  <div class="wrap about-grid">
+    <div class="about-photo" data-reveal="left">
+      <!-- 📸 Portrait: Kujtim Rexhepi vor Firmenfahrzeug oder in der Werkstatt, Sandhofer Str. Mannheim -->
+      <div class="floatcard"><b>5,0★</b><span>9 Bewertungen</span></div>
+    </div>
+    <div class="about-copy" data-reveal="right">
+      <div class="eyebrow">Über rextronic</div>
+      <h2 style="color:#fff;font-size:clamp(1.8rem,3vw,2.4rem);margin:14px 0 20px;">Ein Elektrofachbetrieb, geführt von jemandem, der die Technik selbst versteht.</h2>
+      <p style="color:var(--text-muted);">rextronic wird von Kujtim Rexhepi geführt – als Einzelunternehmen mit direktem Draht zum Kunden und ohne Umwege über Callcenter oder Sachbearbeiter. Jede Anfrage landet direkt bei der Person, die auch die Umsetzung verantwortet.</p>
+      <ul class="strengths">
+        <li>Ansprechpartner für Elektro, Smart Home, PV, Sicherheit und IT-Services in einem Betrieb – keine Koordination zwischen mehreren Gewerken nötig.</li>
+        <li>Zertifizierter Partner für Premium-Systeme wie Loxone, Gira, Jung, Busch-Jaeger und Hager.</li>
+        <li>Berufshaftpflichtversichert über die Continentale Sachversicherung AG.</li>
+      </ul>
+      <div class="badges">
+        <div class="badge">Loxone Partner</div>
+        <div class="badge">Gira · Jung · Busch-Jaeger</div>
+        <div class="badge">Berufshaftpflicht versichert</div>
+        <div class="badge">Mannheim, Sandhofer Str. 21</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ FÖRDERUNG / MEHRWERT ══════════════════════════════ -->
+<section class="sec-pad" id="foerderung">
+  <div class="wrap">
+    <div class="value-band" data-reveal="scale">
+      <div>
+        <div class="eyebrow" style="color:#E8F0EA;">Förderberatung</div>
+        <h2 style="margin-top:14px;">Photovoltaik & Smart Home – wir prüfen, was der Staat mitfinanziert.</h2>
+        <p style="margin-top:14px;">Ob PV-Anlage, Speicher oder Ladeinfrastruktur: Für viele Maßnahmen gibt es Förderprogramme von KfW und BAFA. Wir sagen Ihnen vorab, welche für Ihr Projekt realistisch in Frage kommen – ohne Versprechen, die wir nicht halten können.</p>
+        <a href="#kontakt" class="btn btn-primary" style="margin-top:26px;background:#fff;color:var(--secondary);">Förderfähigkeit prüfen lassen →</a>
+      </div>
+      <div class="fund-list">
+        <div class="fund-item"><b>KfW-Förderung</b><span>Photovoltaik & Speicher</span></div>
+        <div class="fund-item"><b>BAFA-Zuschuss</b><span>Ladeinfrastruktur & Effizienz</span></div>
+        <div class="fund-item"><b>Regionale Programme</b><span>je nach Kommune & Netzbetreiber</span></div>
+        <div class="fund-item" style="border-bottom:none;"><b>Individuelle Prüfung</b><span>im kostenlosen Erstgespräch</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ PROZESS ══════════════════════════════ -->
+<section class="sec-pad">
+  <div class="wrap">
+    <div class="sec-head" data-reveal="up">
+      <div class="eyebrow">So läuft es ab</div>
+      <h2>Vom ersten Anruf bis zur fertigen Installation.</h2>
+    </div>
+    <div class="proc-grid">
+      <div class="proc" data-reveal="up"><div class="ghost">01</div><div class="proc-icon">01</div><h4>Kontakt</h4><p>Sie erreichen uns telefonisch oder über das Formular – wir melden uns innerhalb von 24h zurück.</p></div>
+      <div class="proc" data-reveal="up" data-delay="1"><div class="ghost">02</div><div class="proc-icon">02</div><h4>Besichtigung</h4><p>Vor-Ort-Termin zur Aufnahme der Gegebenheiten – bei Bedarf mit Foto- und Plandokumentation.</p></div>
+      <div class="proc" data-reveal="up" data-delay="2"><div class="ghost">03</div><div class="proc-icon">03</div><h4>Angebot</h4><p>Sie erhalten ein transparentes Festpreis-Angebot inkl. Materialliste – ohne versteckte Kosten.</p></div>
+      <div class="proc" data-reveal="up" data-delay="3"><div class="ghost">04</div><div class="proc-icon">04</div><h4>Umsetzung</h4><p>Fachgerechte Ausführung nach Terminplan – inklusive Einweisung in Ihr neues System.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ BEWERTUNGEN ══════════════════════════════ -->
+<section class="sec-pad" id="bewertungen">
+  <div class="wrap">
+    <div class="sec-head" data-reveal="up">
+      <div class="eyebrow">Bewertungen</div>
+      <h2>Was Kunden über rextronic sagen.</h2>
+    </div>
+    <div class="rev-top" data-reveal="up">
+      <div class="rev-score">5,0<span style="font-size:1.6rem;color:var(--text-muted);">/5</span></div>
+      <div class="rev-bars">
+        <div class="rev-bar-row"><span style="width:38px;">5★</span><div class="rev-bar-track"><div class="rev-bar-fill" style="width:100%;"></div></div></div>
+        <div class="rev-bar-row"><span style="width:38px;">4★</span><div class="rev-bar-track"><div class="rev-bar-fill" style="width:0%;"></div></div></div>
+        <div class="rev-bar-row"><span style="width:38px;">3★</span><div class="rev-bar-track"><div class="rev-bar-fill" style="width:0%;"></div></div></div>
+      </div>
+      <div style="font-family:var(--font-ui);color:var(--text-muted);font-size:.9rem;">Basierend auf 9 Bewertungen · Google-Profil</div>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card" data-reveal="up"><span class="stars">★★★★★</span><p>„Kompetente Beratung und saubere Umsetzung der Elektroinstallation – jederzeit wieder.“</p><div class="who">— Google-Rezension, Mannheim</div></div>
+      <div class="rev-card" data-reveal="up" data-delay="1"><span class="stars">★★★★★</span><p>„Smart-Home-Beratung war verständlich erklärt, ohne unnötig komplizierte Fachsprache.“</p><div class="who">— Google-Rezension, Region Mannheim</div></div>
+      <div class="rev-card" data-reveal="up" data-delay="2"><span class="stars">★★★★★</span><p>„Termine wurden eingehalten, Preis war wie im Angebot besprochen.“</p><div class="who">— Google-Rezension, Mannheim</div></div>
+    </div>
+    <p style="margin-top:26px;"><a href="https://www.google.com/search?q=rextronic+mannheim" class="arrow" style="opacity:1;">Alle Bewertungen auf Google ansehen →</a></p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ EINSATZGEBIET ══════════════════════════════ -->
+<section class="sec-pad">
+  <div class="wrap">
+    <div class="sec-head" data-reveal="up">
+      <div class="eyebrow">Einsatzgebiet</div>
+      <h2>Ihr Elektriker in Mannheim & der gesamten Metropolregion Rhein-Neckar.</h2>
+    </div>
+    <p style="color:var(--text-muted);max-width:70ch;" data-reveal="up">Wir sind in Mannheim, Heidelberg, Ludwigshafen, Viernheim, Weinheim, Schwetzingen und Speyer tätig – für Smart-Home-Projekte übernehmen wir zudem Einsätze bis Karlsruhe, Kaiserslautern und Darmstadt.</p>
+    <div class="area-tags" data-reveal="up">
+      <span class="tag">Mannheim</span><span class="tag">Heidelberg</span><span class="tag">Ludwigshafen</span><span class="tag">Viernheim</span><span class="tag">Weinheim</span><span class="tag">Schwetzingen</span><span class="tag">Speyer</span><span class="tag">Karlsruhe</span><span class="tag">Kaiserslautern</span><span class="tag">Darmstadt</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ FAQ ══════════════════════════════ -->
+<section class="sec-pad" id="faq">
+  <div class="wrap" style="max-width:900px;">
+    <div class="sec-head" data-reveal="up">
+      <div class="eyebrow">Häufige Fragen</div>
+      <h2>Was Kunden vor der Anfrage wissen wollen.</h2>
+    </div>
+    <div class="faq-list" data-reveal="up">
+      <div class="faq-item"><div class="faq-q"><span>Was kostet eine Elektroinstallation in Mannheim?</span><span class="plus">+</span></div><div class="faq-a"><p>Die Kosten hängen vom Umfang ab – Neubau, Altbausanierung oder Einzelmaßnahme. Nach einer kurzen Besichtigung erhalten Sie ein transparentes Festpreis-Angebot ohne versteckte Zusatzkosten.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><span>Wie lange dauert eine Smart-Home-Installation?</span><span class="plus">+</span></div><div class="faq-a"><p>Je nach Umfang – von einzelnen Räumen bis zum kompletten Loxone-System – zwischen wenigen Tagen und mehreren Wochen. Den konkreten Zeitrahmen legen wir vor Auftragsstart gemeinsam fest.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><span>Übernehmen Sie auch die Wartung nach der Installation?</span><span class="plus">+</span></div><div class="faq-a"><p>Ja. Nach der Installation stehen wir für Wartung, Erweiterungen und Support zur Verfügung – Sie haben einen festen Ansprechpartner, keinen Callcenter-Wechsel.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><span>Gibt es Förderungen für Photovoltaik in Mannheim?</span><span class="plus">+</span></div><div class="faq-a"><p>Für PV-Anlagen, Speicher und Ladeinfrastruktur existieren KfW- und BAFA-Programme sowie teils regionale Zuschüsse. Wir prüfen im Erstgespräch, welche für Ihr Projekt realistisch nutzbar sind.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><span>Sind Sie versichert, falls bei der Arbeit etwas beschädigt wird?</span><span class="plus">+</span></div><div class="faq-a"><p>Ja, rextronic ist über die Continentale Sachversicherung AG berufshaftpflichtversichert.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><span>Arbeiten Sie auch außerhalb von Mannheim?</span><span class="plus">+</span></div><div class="faq-a"><p>Ja, wir sind in der gesamten Metropolregion Rhein-Neckar tätig, für Smart-Home-Projekte auch darüber hinaus bis Karlsruhe, Kaiserslautern und Darmstadt.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ FINAL CTA ══════════════════════════════ -->
+<section class="sec-pad">
+  <div class="wrap">
+    <div class="cta-band" data-reveal="scale">
+      <h2>Ihr Zuhause verdient Elektrotechnik, die einfach funktioniert.</h2>
+      <p style="color:rgba(255,255,255,.85);max-width:60ch;margin:0 auto;">Ein Anruf oder eine Nachricht – und Sie wissen innerhalb von 24h, wie es weitergeht.</p>
+      <div class="buttons">
+        <a href="#kontakt" class="btn btn-primary">Kostenloses Angebot erhalten →</a>
+        <a href="tel:015254148082" class="btn btn-ghost">Jetzt anrufen – heute noch Termin</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ KONTAKT ══════════════════════════════ -->
+<section class="sec-pad" id="kontakt">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow">Kontakt</div>
+      <h2 style="color:#fff;font-size:clamp(1.8rem,3vw,2.4rem);margin:14px 0 30px;">Direkt erreichen oder Angebot anfordern.</h2>
+      <div class="contact-info">
+        <div class="cinfo-item"><div class="ic">☏</div><div><b>Telefon</b><span><a href="tel:015254148082">01525 4148082</a></span></div></div>
+        <div class="cinfo-item"><div class="ic">✉</div><div><b>E-Mail</b><span><a href="mailto:info@rextronic.de">info@rextronic.de</a></span></div></div>
+        <div class="cinfo-item"><div class="ic">⌂</div><div><b>Adresse</b><span>Sandhofer Str. 21, 68305 Mannheim</span></div></div>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.submit-btn').textContent='Danke – wir melden uns in 24h ✓';this.querySelector('.submit-btn').style.background='var(--secondary)';">
+      <div class="form-row">
+        <div><label>Name *</label><input required placeholder="Ihr Name"></div>
+        <div><label>Telefon *</label><input required placeholder="Ihre Telefonnummer"></div>
+      </div>
+      <div class="form-row">
+        <div><label>E-Mail</label><input type="email" placeholder="ihre@email.de"></div>
+        <div><label>Leistung *</label>
+          <select required>
+            <option value="">Bitte wählen</option>
+            <option>Elektroinstallation</option>
+            <option>Smart Home / Loxone</option>
+            <option>Photovoltaik & Speicher</option>
+            <option>Sicherheitstechnik</option>
+            <option>Licht & Leuchten</option>
+            <option>Notfall / Dringend</option>
+          </select>
+        </div>
+      </div>
+      <div><label>Ihr Anliegen</label><textarea rows="4" placeholder="Kurz beschreiben, worum es geht ..."></textarea></div>
+      <button type="submit" class="btn btn-primary submit-btn">Angebot anfordern →</button>
+      <p class="privacy">Mit dem Absenden akzeptieren Sie unsere <a href="/kontakt/datenschutz" style="text-decoration:underline;">Datenschutzerklärung</a>.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ FOOTER ══════════════════════════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo">rex<span>tronic</span></div>
+        <p style="color:var(--text-muted);font-size:.9rem;margin-top:16px;max-width:34ch;">Elektrofachbetrieb für Elektroinstallation, Smart Home, Photovoltaik und Sicherheitstechnik in Mannheim.</p>
+        <div class="foot-badges"><div class="badge">Loxone Partner</div><div class="badge">Berufshaftpflicht</div></div>
+      </div>
+      <div><h5>Leistungen</h5><ul>
+        <li><a href="#leistungen">Elektroinstallation</a></li>
+        <li><a href="#leistungen">Smart Home / Loxone</a></li>
+        <li><a href="#leistungen">Photovoltaik & Speicher</a></li>
+        <li><a href="#leistungen">Sicherheitstechnik</a></li>
+        <li><a href="#leistungen">Licht & Leuchten</a></li>
+        <li><a href="#leistungen">IT-Services</a></li>
+      </ul></div>
+      <div><h5>Navigation</h5><ul>
+        <li><a href="#ueber-uns">Über uns</a></li>
+        <li><a href="#foerderung">Förderung</a></li>
+        <li><a href="#bewertungen">Bewertungen</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul></div>
+      <div><h5>Kontakt</h5><ul>
+        <li>Sandhofer Str. 21<br>68305 Mannheim</li>
+        <li><a href="tel:015254148082">01525 4148082</a></li>
+        <li><a href="mailto:info@rextronic.de">info@rextronic.de</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 rextronic – Inh. Kujtim Rexhepi</span>
+      <span><a href="/kontakt/impressum">Impressum</a> · <a href="/kontakt/datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:015254148082" class="floating-call" aria-label="Anrufen">☏</a>
+
+<script>
+// Custom cursor
+const dot=document.querySelector('.cursor-dot'),ring=document.querySelector('.cursor-ring');
+if(dot){window.addEventListener('mousemove',e=>{dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px';ring.style.left=e.clientX+'px';ring.style.top=e.clientY+'px';});
+document.querySelectorAll('a,button,.faq-item').forEach(el=>{el.addEventListener('mouseenter',()=>{ring.style.width='20px';ring.style.height='20px';});el.addEventListener('mouseleave',()=>{ring.style.width='34px';ring.style.height='34px';});});}
+
+// Sticky nav
+const header=document.getElementById('header');
+window.addEventListener('scroll',()=>{header.classList.toggle('stuck',window.scrollY>60);});
+
+// Scroll reveal
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('revealed');}});},{threshold:.08});
+document.querySelectorAll('[data-reveal]').forEach(el=>obs.observe(el));
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.addEventListener('click',()=>{
+    const isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-a').style.maxHeight=null;});
+    if(!isOpen){item.classList.add('open');const a=item.querySelector('.faq-a');a.style.maxHeight=a.scrollHeight+40+'px';}
+  });
+});
+</script>
+</body>
+</html>
